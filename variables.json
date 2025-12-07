@@ -1,0 +1,17 @@
+{
+    "EMAIL_ON_FAILURE": [
+        "rit.ojha2253@gmail.com"
+    ],
+    "GOOGLE_DRIVE_CONN": {
+        "CONN_ID": "google_drive_default",
+        "FOLDER_IDS": {
+            "SOURCE": "1Z0Tb5wKZVBum4kLYzKzMwRqsvz70LA_L",
+            "DESTINATION": "1CO6esZpN6KVvh4ZQnS6Nsjw-4yu44I6h"
+        }
+    },
+    "TEMP_PATHS": {
+        "BATCH_FILES_PATH": "temp/batch_files",
+        "BATCH_INFO_PATH": "temp/batch_info"
+    },
+    "CURRENT_BATCH_ID": ""
+}

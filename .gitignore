@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+Notes.md
+questions
+keys/
+.env
+credentials/
+logs/
+docker-compose_wc.yaml
