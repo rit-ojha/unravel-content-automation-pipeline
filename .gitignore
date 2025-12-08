@@ -9,3 +9,7 @@ keys/
 credentials/
 logs/
 docker-compose_wc.yaml
+/config/airflow_wc.txt
+reference/
+dags/utils/file_metadata.py
+data/media_files_info.db
