@@ -255,7 +255,7 @@ The pipeline automates the organization and migration of travel media content th
 
 1. **Source Detection** (`check_files_in_source`)
    - Connects to Google Drive source location
-   - Traverses folder hierarchy using BFS algorithm
+   - Traverses folder hierarchy using DFS algorithm
    - Validates folder structure (date/country/city format)
    - Validates file types (images and videos only)
    - Detects and skips orphan files
@@ -708,16 +708,6 @@ After successful migration, files are organized in the destination location:
 - Content quality and resolution metrics
 - Video duration distribution
 - Daily ingestion trends
-
----
-
-## License
-
-<!-- Add license information if applicable -->
-
-## Contributors
-
-<!-- Add contributor information if applicable -->
 
 ---
 
